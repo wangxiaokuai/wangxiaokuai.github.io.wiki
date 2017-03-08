@@ -1,3 +1,3 @@
 我的目录
-[Home](home.html)
+[Home](./)
 [CSS样式](./CSS样式)
